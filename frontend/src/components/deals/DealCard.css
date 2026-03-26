@@ -1,0 +1,72 @@
+.deal-card {
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  background-color: var(--bg-surface);
+}
+
+.deal-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  border-color: rgba(46, 212, 128, 0.3); /* Subtle teal glow on hover */
+}
+
+.deal-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.deal-title {
+  color: var(--text-main);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.deal-value {
+  color: var(--accent-teal);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.deal-company {
+  color: var(--text-muted);
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.deal-footer {
+  margin-top: auto;
+}
+
+.deal-meta {
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.meta-label {
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.meta-value {
+  color: var(--text-main);
+  font-weight: 700;
+}
+
+.progress-bg {
+  width: 100%;
+  height: 6px;
+  background-color: var(--bg-app);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: var(--accent-blue);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
